@@ -46,7 +46,7 @@
         </div>
 
         <div class="mt-6 rounded-xl bg-white/10 p-4 text-xs text-indigo-100 backdrop-blur">
-            <p class="mb-1 font-semibold text-white">Demo accounts (password: <span class="font-mono">password</span>)</p>
+            <p class="mb-1 font-semibold text-white">Demo accounts</p>
             <p>admin@school.com · teacher@school.com · accountant@school.com · student@school.com</p>
         </div>
     </div>

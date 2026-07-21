@@ -14,7 +14,8 @@ class BrandingTest extends TestCase
             ->assertOk()
             ->assertSee('ClassMaster')
             ->assertSee(asset('images/branding/classmaster-lockup.png'), false)
-            ->assertSee(asset('site.webmanifest'), false);
+            ->assertSee(asset('site.webmanifest'), false)
+            ->assertDontSee('password:');
 
         $this->assertFileExists(public_path('favicon.ico'));
         $this->assertFileExists(public_path('apple-touch-icon.png'));
