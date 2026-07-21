@@ -3,7 +3,8 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Report Card · {{ $student->full_name }}</title>
+    <title>Report Card · {{ $student->full_name }} · {{ config('app.name') }}</title>
+    <x-brand-icons />
     @vite(['resources/css/app.css'])
     <style>@media print { .no-print { display: none !important; } body { background: #fff; } }</style>
 </head>
@@ -16,12 +17,9 @@
 
         <div class="rounded-xl border border-slate-200 bg-white p-8 shadow-sm">
             <div class="flex items-center justify-between border-b-2 border-slate-800 pb-4">
-                <div class="flex items-center gap-3">
-                    <div class="flex h-12 w-12 items-center justify-center rounded-lg bg-indigo-600 text-xl font-bold text-white">C</div>
-                    <div>
-                        <h1 class="text-xl font-bold text-slate-800">ClassMaster School</h1>
-                        <p class="text-sm text-slate-500">Student Report Card</p>
-                    </div>
+                <div>
+                    <x-application-logo variant="lockup" class="h-14 w-auto max-w-64" />
+                    <p class="mt-1 text-sm text-slate-500">Student Report Card</p>
                 </div>
                 <div class="text-right text-sm">
                     <p class="font-semibold text-slate-700">{{ $exam->name }}</p>

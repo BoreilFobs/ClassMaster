@@ -4,7 +4,8 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="csrf-token" content="{{ csrf_token() }}">
-    <title>@yield('title', 'Dashboard') · ClassMaster</title>
+    <title>@yield('title', 'Dashboard') · {{ config('app.name') }}</title>
+    <x-brand-icons />
     @vite(['resources/css/app.css', 'resources/js/app.js'])
 </head>
 <body class="h-full overflow-x-hidden bg-slate-100 text-slate-900 antialiased">
@@ -19,8 +20,9 @@
             <button @click="open = true" class="rounded-lg border border-slate-200 bg-white/80 p-2 text-slate-500 shadow-sm transition hover:-translate-y-0.5 hover:border-slate-300 hover:text-slate-800 lg:hidden" aria-label="Open navigation">
                 <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5"/></svg>
             </button>
+            <x-application-logo alt="" class="h-9 w-9 shrink-0 lg:hidden" />
             <div>
-                <p class="text-xs font-semibold uppercase tracking-[0.24em] text-slate-400">ClassMaster</p>
+                <p class="text-xs font-semibold uppercase tracking-[0.24em] text-slate-400">{{ config('app.name') }}</p>
                 <h1 class="text-base font-semibold text-slate-900 sm:text-lg">@yield('header', 'Dashboard')</h1>
             </div>
             <div class="ml-auto flex items-center gap-3">

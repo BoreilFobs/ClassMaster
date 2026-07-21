@@ -3,15 +3,14 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Sign in · ClassMaster</title>
+    <title>Sign in · {{ config('app.name') }}</title>
+    <x-brand-icons />
     @vite(['resources/css/app.css', 'resources/js/app.js'])
 </head>
 <body class="flex min-h-full items-center justify-center bg-gradient-to-br from-slate-900 via-indigo-900 to-slate-800 p-4">
     <div class="w-full max-w-md">
-        <div class="mb-6 text-center">
-            <div class="mx-auto mb-3 flex h-14 w-14 items-center justify-center rounded-2xl bg-indigo-600 text-2xl font-bold text-white shadow-lg">C</div>
-            <h1 class="text-2xl font-bold text-white">ClassMaster</h1>
-            <p class="text-sm text-indigo-200">School Management System</p>
+        <div class="mb-6 rounded-2xl bg-white/95 px-5 py-4 shadow-xl shadow-slate-950/20 backdrop-blur">
+            <x-application-logo variant="lockup" alt="{{ config('app.name') }} — School Management System" class="mx-auto h-auto w-full" />
         </div>
 
         <div class="rounded-2xl bg-white p-8 shadow-2xl">

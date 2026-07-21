@@ -64,9 +64,9 @@
     :class="open ? 'translate-x-0' : '-translate-x-full'"
 >
     <div class="flex h-16 items-center gap-3 border-b border-white/10 px-5">
-        <div class="flex h-10 w-10 items-center justify-center rounded-lg bg-gradient-to-br from-cyan-400 to-blue-700 text-sm font-black text-white shadow-lg shadow-cyan-950/40">CM</div>
+        <x-application-logo alt="" class="h-12 w-12 shrink-0 drop-shadow-lg" />
         <div>
-            <span class="block text-base font-bold text-white">ClassMaster</span>
+            <span class="block text-base font-bold text-white">{{ config('app.name') }}</span>
             <span class="block text-xs font-medium capitalize text-slate-400">{{ $role }} workspace</span>
         </div>
         <button @click="open = false" class="ml-auto rounded-lg p-2 text-slate-400 transition hover:bg-white/10 hover:text-white lg:hidden" aria-label="Close navigation">

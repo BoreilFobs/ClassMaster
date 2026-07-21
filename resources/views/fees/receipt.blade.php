@@ -3,7 +3,8 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Receipt {{ $payment->receipt_number }}</title>
+    <title>Receipt {{ $payment->receipt_number }} · {{ config('app.name') }}</title>
+    <x-brand-icons />
     @vite(['resources/css/app.css'])
     <style>@media print { .no-print { display: none !important; } body { background: #fff; } }</style>
 </head>
@@ -17,12 +18,9 @@
 
         <div class="rounded-xl border border-slate-200 bg-white p-8 shadow-sm">
             <div class="flex items-center justify-between border-b border-slate-200 pb-4">
-                <div class="flex items-center gap-3">
-                    <div class="flex h-10 w-10 items-center justify-center rounded-lg bg-indigo-600 font-bold text-white">C</div>
-                    <div>
-                        <h1 class="text-lg font-bold text-slate-800">ClassMaster School</h1>
-                        <p class="text-xs text-slate-500">Official Payment Receipt</p>
-                    </div>
+                <div>
+                    <x-application-logo variant="lockup" class="h-12 w-auto max-w-56" />
+                    <p class="mt-1 text-xs text-slate-500">Official Payment Receipt</p>
                 </div>
                 <div class="text-right">
                     <p class="font-mono text-sm font-semibold text-slate-700">{{ $payment->receipt_number }}</p>
